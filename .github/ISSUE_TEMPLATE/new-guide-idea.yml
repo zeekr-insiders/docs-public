@@ -1,0 +1,48 @@
+name: Suggest a new guide or topic
+description: Propose a guide that does not exist yet.
+title: "[Guide idea] "
+labels: [new-guide]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Our guides grow out of what owners actually need. If you have found
+        yourself explaining the same thing over and over, or hunting for
+        information that was nowhere to be found, that is usually a sign a
+        guide should exist.
+
+  - type: input
+    id: topic
+    attributes:
+      label: What should the guide cover?
+      description: A short name or one-line summary is fine.
+      placeholder: "e.g. Charging on regional road trips"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does it solve?
+      description: >-
+        When would someone reach for this guide? What happens today without
+        it?
+    validations:
+      required: true
+
+  - type: textarea
+    id: contents
+    attributes:
+      label: What should it include?
+      description: >-
+        Optional. Any sections, tips or hard-won lessons you think belong in
+        it. Even a rough list gives us a head start.
+
+  - type: dropdown
+    id: involvement
+    attributes:
+      label: Would you like to help write it?
+      options:
+        - "Yes, happy to draft or contribute"
+        - "Maybe, ask me when it starts"
+        - "No, just sharing the idea"
