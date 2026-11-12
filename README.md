@@ -15,7 +15,7 @@
   <a href="https://github.com/zeekr-insiders/docs-public/releases">
     <img src="https://img.shields.io/github/v/release/zeekr-insiders/docs-public?label=latest%20release&style=flat-square&color=1a1a1a" alt="Latest release">
   </a>
-  <img src="https://img.shields.io/badge/guides-6-1a1a1a?style=flat-square" alt="6 guides">
+  <img src="https://img.shields.io/badge/guides-7-1a1a1a?style=flat-square" alt="7 guides">
   <img src="https://img.shields.io/badge/Zeekr%20Insiders-owner--led%20%F0%9F%87%A6%F0%9F%87%BA-1a1a1a?style=flat-square" alt="Owner-led Australian community">
   <a href="LICENSE">
     <img src="https://img.shields.io/badge/licence-MIT-1a1a1a?style=flat-square" alt="MIT licence">
@@ -35,6 +35,7 @@ If you'd like to contribute your thoughts, [open an issue](https://github.com/ze
 | Guide | What it covers | |
 | --- | --- | ---: |
 | **Code of Conduct** | The standards of behaviour every member agrees to, and how they are upheld | [PDF](https://github.com/zeekr-insiders/docs-public/releases/latest/download/code-of-conduct.pdf) |
+| **Forum Terms of Use** | The rules for using the Zeekr Insiders forum, including content, privacy and moderation | [PDF](https://github.com/zeekr-insiders/docs-public/releases/latest/download/forum-terms.pdf) |
 | **State Representative Guide** | What it means to represent Zeekr Insiders in your state or territory | [PDF](https://github.com/zeekr-insiders/docs-public/releases/latest/download/state-rep-guide.pdf) |
 
 ### Trips and events
